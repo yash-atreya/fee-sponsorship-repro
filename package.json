@@ -10,13 +10,12 @@
   "dependencies": {
     "ox": "^0.9.8",
     "porto": "^0.2.23",
-    "viem": "^2.37.12"
+    "viem": "^2.38.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.0.0"
   },
-  "keywords": ["porto", "fee-sponsorship", "ethereum", "reproduction"],
   "author": "Beam Pay",
   "license": "MIT"
 }
